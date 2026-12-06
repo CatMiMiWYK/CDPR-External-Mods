@@ -1,0 +1,210 @@
+[
+  {
+    "file": "collectorsreap-1.21.1-1.5.5.jar",
+    "size": 1607741,
+    "sha256": "14161565b25ab57453945f5df904bdfdac14ea79f6af72807e7f2c279ea12fd0",
+    "modId": "collectorsreap",
+    "license": "MIT",
+    "authors": "reNIK03, brdbrn, community port contributors"
+  },
+  {
+    "file": "createdelightcore-2.0.0.7.jar",
+    "size": 52501514,
+    "sha256": "168e8ba5484be499adc812504c3ed31633ac5bd8667f601128e2a9a18f0003e3",
+    "modId": "createdelightcore\" #mandatory",
+    "license": "Custom non-commercial license for code; ARR for textures, models, and related assets",
+    "authors": "Jason's Impart\" #optional"
+  },
+  {
+    "file": "createtransmission-1.2.2+neoforge-create6-1.21.1.jar",
+    "size": 250901,
+    "sha256": "0869f9cbf7c291ed680df8bb345cfffb63ed2c7b494eddb8314778cda848e8fe",
+    "modId": "createtransmission",
+    "license": "MIT",
+    "authors": "SerpensSolida"
+  },
+  {
+    "file": "fluxoftetra-1.21-1.21.1-6.9.0-1.0.3-fix.jar",
+    "size": 19797,
+    "sha256": "f33183e77d19efe38fd7a33849b0b8748ed46e8b748efe9557d38da29d03e5d2",
+    "modId": "fluxoftetra",
+    "license": "APGL 3.0",
+    "authors": "_yi_ran_"
+  },
+  {
+    "file": "geotetraarmor-1.21-1.21.1-6.9.0-1.0.4-fix.jar",
+    "size": 102773,
+    "sha256": "58c255e4c912350be77f6b2408a731260b5cefee02681bde3429b21826121dac",
+    "modId": "geotetraarmor",
+    "license": "All Rights Reserved",
+    "authors": "Yiran"
+  },
+  {
+    "file": "more_mod_tetra-1.21-1.21.1-2.4.22.jar",
+    "size": 2914585,
+    "sha256": "5282ff2c16ae329e7d947b4b4c095ab330836650dc51c9a895d41a62c2a84198",
+    "modId": "more_mod_tetra",
+    "license": "LGPL-2.1",
+    "authors": "Inolia Zaicek"
+  },
+  {
+    "file": "mutil-1.21.1-7.0.0.jar",
+    "size": 96836,
+    "sha256": "843c00dda313f9180ddf4347bff6669822ca12bdb75d00cc8fff98b633e9f388",
+    "modId": "mutil",
+    "license": "MIT",
+    "authors": "Mickelus"
+  },
+  {
+    "file": "silentsdelight-1.21.1-1.0.1.jar",
+    "size": 146791,
+    "sha256": "0d7bde6ba7022a8c0e627bcbea2ac56b7b5680ec40cad9f2fa759b2a905c102b",
+    "modId": "silentsdelight",
+    "license": "MIT",
+    "authors": "Scouter"
+  },
+  {
+    "file": "simplejadetetra-1.21-1.21.1-6.9.0-1.0.0.jar",
+    "size": 3634,
+    "sha256": "adf33aed677a9b2b6a451792d6df089721758d2977210657741f48aeab0e0815",
+    "modId": "simplejadetetra",
+    "license": "All Rights Reserved",
+    "authors": "_yi_ran_"
+  },
+  {
+    "file": "tetra-1.21.1-7.0.0.jar",
+    "size": 4039044,
+    "sha256": "b983dde2c023d5953a3f139223e68d3ee605bc8725dc8d9aac7e096a498ef481",
+    "modId": "tetra",
+    "license": "ARR",
+    "authors": "Mickelus"
+  },
+  {
+    "file": "tetra_addition-1.21-1.21.1-6.9.0-1.1.jar",
+    "size": 11121,
+    "sha256": "271b99cdb6d3a1fd8604000462e420e6861e024e4361aa9b587d5db98b79ee52",
+    "modId": "tetra_addition",
+    "license": "GPL-3.0-or-later",
+    "authors": "_yi_ran_"
+  },
+  {
+    "file": "tetra_attribute_rebalancing-1.21-1.21.1-6.9.0-1.0.0-PrecisionFix.jar",
+    "size": 6254,
+    "sha256": "ba2df0e178c8d8b43bf782d434ba53d71a32eda9f45ebbc48f476f1f8b5affeb",
+    "modId": "tetra_attribute_rebalancing",
+    "license": "All Rights Reserved",
+    "authors": "Yiran"
+  },
+  {
+    "file": "tetra_data_kubejs-1.21-1.21.1-1.3.2.jar",
+    "size": 186344,
+    "sha256": "194342f3929ae898eda18275de5335541e30287239f3f57b3b1abe2cd857cf16",
+    "modId": "tetra_data_kubejs",
+    "license": "All Rights Reserved",
+    "authors": "hp"
+  },
+  {
+    "file": "tetra_inherit_enchant-1.21-1.21.1-6.9.0-1.0.0.jar",
+    "size": 25962,
+    "sha256": "131f0927697cadaca5420b1ce4ed2dfa6a99f9c0b1f0fec94c084542b181c97d",
+    "modId": "tetra_inherit_enchant",
+    "license": "All Rights Reserved",
+    "authors": "_yi_ran_"
+  },
+  {
+    "file": "tetra_insight-1.21-1.21.1-0.1.6.jar",
+    "size": 429037,
+    "sha256": "c7449e15650c13e98f5a53fb24505d1025874db3483dd595f89908d539be6a8f",
+    "modId": "tetra_insight",
+    "license": "MIT",
+    "authors": "SSWTLZZ"
+  },
+  {
+    "file": "tetra_material_overhaul-1.21-1.21.1-6.9.0-1.0.1.jar",
+    "size": 10792,
+    "sha256": "01d22d1bee5662b728573f28b7549887e272ca0cd4e688ea87988304104af4a1",
+    "modId": "tetra_material_overhaul",
+    "license": "All Rights Reserved",
+    "authors": "Yiran"
+  },
+  {
+    "file": "tetra_modify_core-1.21-1.21.1-6.9.0-1.0.10.jar",
+    "size": 67724,
+    "sha256": "5d5cbe1993444e6b457c6c837e586de1dcdb6394366ea9c064d49d6befd43c8b",
+    "modId": "tetra_modify_core",
+    "license": "All Rights Reserved",
+    "authors": "_yi_ran_"
+  },
+  {
+    "file": "tetra_over_honing-1.21-1.21.1-6.9.0-1.0.1-fix.jar",
+    "size": 13185,
+    "sha256": "b431f30f6fdbbc44eab7e18cd078f3f8b79a38eabbe5d3c6ee121fe50779e845",
+    "modId": "tetra_over_honing",
+    "license": "LGPL 3.0",
+    "authors": "_yi_ran_"
+  },
+  {
+    "file": "tetra_view-1.21-1.21.1-6.9.0-1.0.2.jar",
+    "size": 19302,
+    "sha256": "814090d69d96f902a6d5028506f0872dd26c13981de484fa00affee176922134",
+    "modId": "tetra_view",
+    "license": "LGPL 3.0",
+    "authors": "_yi_ran_"
+  },
+  {
+    "file": "tetracelium-1.21-1.21.1-1.3.1.jar",
+    "size": 298175,
+    "sha256": "a69613742a12a1510e7edd5fc4d9c8a1db1f95207d01568fd0f5c8f1eb2e26b2",
+    "modId": "tetracelium",
+    "license": "ARR",
+    "authors": "Mickelus"
+  },
+  {
+    "file": "tetracompat-1.21-1.21.1-1.0.0.jar",
+    "size": 24634,
+    "sha256": "9e4b6c13ac1d06c376d4e5e5ff970c68228d17f0432a17222b0774f3f5c7d786",
+    "modId": "tetracompat",
+    "license": "MIT",
+    "authors": "SSWTLZZ"
+  },
+  {
+    "file": "tetrajs-1.21-1.21.1-2001-6.9.0-1.0.2.jar",
+    "size": 97039,
+    "sha256": "a1d282bcdf038cd42c1cf855a91d436b55d2211f83ba51fb7cf9ec2a8968d97b",
+    "modId": "tetrajs",
+    "license": "All Rights Reserved",
+    "authors": "Yiran"
+  },
+  {
+    "file": "tetratic_combat_expanded-1.21-1.21.1-2.8.3.jar",
+    "size": 25924,
+    "sha256": "28e3bee535708d883ad6cd5a95f3b8b920c0b59a68f6a7b14e1a585b83f5cf7d",
+    "modId": "tetratic_combat_expanded",
+    "license": "MIT",
+    "authors": "Firelight Studios (BluSpring, Kiran), Smartin, Ace"
+  },
+  {
+    "file": "tetrawear-1.21-1.21.1-1.0.0.jar",
+    "size": 882136,
+    "sha256": "7fb67abbc386879b0c1e16f7e31c98474264f1f8fb17888cb6fa5575e32b8f81",
+    "modId": "tetrawear",
+    "license": "ARR",
+    "authors": "Mickelus"
+  },
+  {
+    "file": "tetrawhetstone-1.21-1.21.1-1.1.0.jar",
+    "size": 15805,
+    "sha256": "178a165836c2a0e8c04a44a4443b6c6543e4bcefe73df6adccb84f889b53a55f",
+    "modId": "tetrawhetstone",
+    "license": "All Rights Reserved",
+    "authors": "hp"
+  },
+  {
+    "file": "vintagedelight-1.21.1-0.1.6.jar",
+    "size": 1091762,
+    "sha256": "078899ad688fd590eaedada6a0ba9b3235d7ce74b5c460cae705b8a06ba01b2c",
+    "modId": "vintagedelight",
+    "license": "MIT",
+    "authors": "Ribs, community port contributors"
+  }
+]
